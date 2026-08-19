@@ -8,9 +8,9 @@ Login with ssh to first k3s node
 
 Clone Git Repo
 ```console
-apt update && apt install git -y
+sudo apt update && apt install git -y
 CLONE_URL="https://github.com/shesselink81/k3s-cluster-scripts.git"
-git clone "$CLONE_URL" .
+git clone "$CLONE_URL"
 ```
 
 Every script/stack that needs credentials reads them from a `.env` file next
@@ -36,9 +36,9 @@ Login with ssh to second k3s node
 
 Clone Git Repo
 ```console
-apt update && apt install git -y
+sudo apt update && apt install git -y
 CLONE_URL="https://github.com/shesselink81/k3s-cluster-scripts.git"
-git clone "$CLONE_URL" .
+git clone "$CLONE_URL"
 ```
 
 Set execute permissions on scripts in folder k3s and start k3s CP node install
