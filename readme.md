@@ -1,4 +1,4 @@
-# script-repo
+# k3s-cluster-scripts repo
 
 A personal collection of scripts for bootstrapping/maintaining k3s clusters.
 
@@ -9,7 +9,7 @@ Login with ssh to first k3s node
 Clone Git Repo
 ```console
 apt update && apt install git -y
-CLONE_URL="https://github.com/shesselink81/script-repo-public.git"
+CLONE_URL="https://github.com/shesselink81/k3s-cluster-scripts.git"
 git clone "$CLONE_URL" .
 ```
 
@@ -18,13 +18,14 @@ to it. None of those `.env` files are committed — copy the matching
 `.env.example` to `.env` and fill in your own values before running anything:
 
 ```console
+cd k3s-cluster-scripts
 cp k3s/.env.example k3s/.env
 ```
 
 Set execute permissions on scripts in folder k3s and start k3s cluster install
 
 ```console
-cd ./k3s
+cd k3s
 chmod +x *.sh
 sudo ./create-cluster-v3.sh <IP ADDRESS K3S NODE>
 ```
@@ -36,14 +37,14 @@ Login with ssh to second k3s node
 Clone Git Repo
 ```console
 apt update && apt install git -y
-CLONE_URL="https://github.com/shesselink81/script-repo-public.git"
+CLONE_URL="https://github.com/shesselink81/k3s-cluster-scripts.git"
 git clone "$CLONE_URL" .
 ```
 
 Set execute permissions on scripts in folder k3s and start k3s CP node install
 
 ```console
-cd ./k3s
+cd ./k3s-cluster-scripts/k3s
 chmod +x *.sh
 sudo ./add_k3s_node.sh <server-ip> <node-ip> <token>
 #   server-ip  : IP of the existing control-plane (e.g. 192.0.2.3)
