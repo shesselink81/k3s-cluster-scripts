@@ -1,0 +1,5 @@
+[safe]
+	directory = /home/youruser
+[user]
+	email = you@example.com
+	name = Your Name

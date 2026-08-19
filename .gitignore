@@ -1,0 +1,43 @@
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.cer
+*.csr
+*.pfx
+*.p12
+id_rsa*
+known_hosts
+rclone.conf
+wg0.conf
+k3s/ghcr-secret-flux-system.yaml
+
+# ACME / cert-issuance state
+**/acmeout/
+.ash_history
+
+# Kube / tool caches
+.kube/
+.vscode/
+.azure/
+node_modules/
+
+# Runtime data & DNS server state
+docker/dns-server/config/
+docker/nextcloud/data/
+docker/nextcloud/html/
+docker/adguard/work/
+docker-backups/
+
+# Logs, editor state, misc
+*.log
+.viminfo
+.bash_history
+.lesshst
+
+# OS/editor cruft
+Thumbs.db
+.DS_Store
